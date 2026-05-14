@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DY'S SHOP</title>
+
+<!-- FACEBOOK PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)
+}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', 'TON_PIXEL_ID');
+fbq('track', 'PageView');
+</script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:url('affiche.webp') no-repeat center center fixed;
+background-size:cover;
+color:white;
+}
+
+body::before{
+content:"";
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.78);
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:20px;
+font-size:32px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.hero{
+padding:40px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:38px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.95;
+}
+
+.info{
+background:rgba(0,0,0,0.85);
+margin:20px;
+padding:25px;
+border-radius:14px;
+line-height:1.7;
+font-size:16px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:20px;
+}
+
+.product{
+background:rgba(0,0,0,0.88);
+padding:15px;
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.product:hover{
+transform:translateY(-5px);
+}
+
+.product img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.product h3{
+margin-top:15px;
+font-size:24px;
+}
+
+.product p{
+margin-top:10px;
+line-height:1.6;
+font-size:15px;
+}
+
+.old{
+text-decoration:line-through;
+color:#ff4d4d;
+font-size:16px;
+margin-top:12px;
+}
+
+.new{
+color:#00ff88;
+font-size:24px;
+font-weight:bold;
+margin-top:8px;
+}
+
+button{
+width:100%;
+padding:15px;
+margin-top:18px;
+border:none;
+border-radius:10px;
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.buy-btn{
+background:#25D366;
+}
+
+.more-btn{
+background:#ff9800;
+margin-top:10px;
+}
+
+button:hover{
+opacity:0.9;
+transform:scale(1.02);
+}
+
+#notif{
+position:fixed;
+bottom:20px;
+left:20px;
+background:black;
+padding:12px 18px;
+border-radius:10px;
+font-size:14px;
+display:none;
+z-index:999;
+}
+
+@media(max-width:768px){
+
+header{
+font-size:26px;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.product img{
+height:240px;
+}
+
+button{
+font-size:16px;
+padding:14px;
+}
+
+.info{
+font-size:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>DY'S SHOP</header>
+
+<section class="hero">
+
+<h1>🔥 Ballons de Basketball & Accessoires Sportifs en Promotion</h1>
+
+<p>
+Qualité • Résistance • Performance • Accessoires Premium
+</p>
+
+</section>
+
+<section class="info">
+
+<h2 style="margin-bottom:15px;">🛒 Informations importantes</h2>
+
+<p>
+✅ En cliquant sur le bouton <b>"Acheter"</b>, vous serez directement redirigé vers le livreur sur WhatsApp afin de confirmer rapidement votre commande et recevoir votre livraison.
+</p>
+
+<br>
+
+<p>
+🚚 Livraison rapide à Cotonou & Calavi en moins de 72h.
+</p>
+
+<br>
+
+<p>
+📍 Pour les clients du Nord Bénin :
+</p>
+
+<p style="margin-top:10px;">
+OKEDAMA, tourner à droite avant l'hôpital Chinois en quittant la place Hubert MAGA, ensuite troisième von à droite puis première von à gauche.
+</p>
+
+<p style="margin-top:10px;">
+✅ Disponible dès aujourd’hui.
+</p>
+
+<br>
+
+<p>
+🔥 Stock limité — premier arrivé, premier servi.
+</p>
+
+<br>
+
+<p>
+ℹ️ Le bouton <b>"En savoir plus"</b> est uniquement réservé aux personnes ayant une extrême incompréhension concernant les produits ou la livraison.
+</p>
+
+</section>
+
+<section class="products">
+
+<!-- MOLTEN -->
+
+<div class="product">
+
+<img src="molten.webp" alt="Molten GG7X">
+
+<h3>MOLTEN FIBA GG7X</h3>
+
+<p>
+Ballon premium en cuir haute qualité utilisé pour les matchs et entraînements intensifs. Très bonne adhérence, excellente durabilité sur terrain béton ou parquet. Taille 7 officielle idéale pour joueurs sérieux recherchant confort, précision et performance.
+</p>
+
+<p class="old">12 000 FCFA</p>
+
+<p class="new">10 000 FCFA</p>
+
+<button class="buy-btn" onclick="buy('MOLTEN FIBA GG7X')">
+Acheter
+</button>
+
+<button class="more-btn" onclick="moreInfo('MOLTEN FIBA GG7X')">
+En savoir plus
+</button>
+
+</div>
+
+<!-- SPORT -->
+
+<div class="product">
+
+<img src="sport.webp" alt="Sport Taille 7">
+
+<h3>SPORT Taille 7</h3>
+
+<p>
+Ballon économique parfait pour entraînement extérieur, loisirs et matchs entre amis. Matière résistante adaptée aux terrains bétonnés. Léger, confortable et idéal pour utilisation quotidienne.
+</p>
+
+<p class="old">5 000 FCFA</p>
+
+<p class="new">3 000 FCFA</p>
+
+<button class="buy-btn" onclick="buy('SPORT Taille 7')">
+Acheter
+</button>
+
+<button class="more-btn" onclick="moreInfo('SPORT Taille 7')">
+En savoir plus
+</button>
+
+</div>
+
+<!-- YING YANG -->
+
+<div class="product">
+
+<img src="yinyang.webp" alt="Ying Yang">
+
+<h3>Ballon Customisé Ying Yang</h3>
+
+<p>
+Ballon exclusif avec design Ying Yang unique et moderne de taille 7. Excellent grip, finition premium et style très original qui attire immédiatement l’attention sur le terrain. Parfait pour joueurs voulant se démarquer.
+</p>
+
+<p class="old">20 000 FCFA</p>
+
+<p class="new">18 000 FCFA</p>
+
+<button class="buy-btn" onclick="buy('Ying Yang')">
+Acheter
+</button>
+
+<button class="more-btn" onclick="moreInfo('Ying Yang')">
+En savoir plus
+</button>
+
+</div>
+
+<!-- KOBE -->
+
+<div class="product">
+
+<img src="kobe.webp" alt="Kobe Bryant Violet">
+
+<h3>Kobe Bryant Violet - Taille 6</h3>
+
+<p>
+Ballon hommage à Kobe Bryant avec finition violette élégante et design inspiré de la Mamba Mentality. Taille 6 idéale pour adolescents, jeunes joueurs ou personnes préférant une prise en main plus légère. Très bon contrôle, excellente adhérence et qualité durable pour entraînement ou collection.
+</p>
+
+<p class="old">18 000 FCFA</p>
+
+<p class="new">16 000 FCFA</p>
+
+<button class="buy-btn" onclick="buy('Kobe Bryant Violet Taille 6')">
+Acheter
+</button>
+
+<button class="more-btn" onclick="moreInfo('Kobe Bryant Violet Taille 6')">
+En savoir plus
+</button>
+
+</div>
+
+<!-- POMPE -->
+
+<div class="product">
+
+<img src="pompe.webp" alt="Pompe Sportive">
+
+<h3>Pompe Sportive Premium</h3>
+
+<p>
+Petite pompe portable avec gonfleurs intégrés permettant de gonfler rapidement vos ballons partout. Compacte, légère et facile à transporter pour entraînements, matchs ou déplacements. Accessoire indispensable pour maintenir vos ballons toujours prêts à l’utilisation.
+</p>
+
+<p class="old">5 000 FCFA</p>
+
+<p class="new">3 000 FCFA</p>
+
+<button class="buy-btn" onclick="buy('Pompe Sportive Premium')">
+Acheter
+</button>
+
+<button class="more-btn" onclick="moreInfo('Pompe Sportive Premium')">
+En savoir plus
+</button>
+
+</div>
+
+</section>
+
+<div id="notif"></div>
+
+<script>
+
+// ACHETER
+function buy(product){
+
+fbq('track','InitiateCheckout',{
+content_name:product
+});
+
+let msg="Bonjour, je veux acheter : "+product+" | Ville: ____ | Quantité: ____";
+
+window.open(
+"https://wa.me/2290195051437?text="+encodeURIComponent(msg)
+);
+
+}
+
+// EN SAVOIR PLUS
+function moreInfo(product){
+
+fbq('track','Contact');
+
+let msg="Bonjour, je souhaite avoir plus d'informations concernant : "+product;
+
+window.open(
+"https://wa.me/2290197250888?text="+encodeURIComponent(msg)
+);
+
+}
+
+// NOTIFICATIONS
+
+let products=[
+"MOLTEN FIBA GG7X",
+"SPORT Taille 7",
+"Ying Yang",
+"Kobe Bryant Violet Taille 6",
+"Pompe Sportive Premium"
+];
+
+function notif(){
+
+let n=document.getElementById("notif");
+
+let p=products[Math.floor(Math.random()*products.length)];
+
+n.innerHTML="🔥 Achat confirmé à Cotonou : "+p;
+
+n.style.display="block";
+
+setTimeout(()=>{
+n.style.display="none";
+},4000);
+
+}
+
+setInterval(notif,12000);
+
+</script>
+
+</body>
+</html>
